@@ -1,5 +1,4 @@
 # Netflix-Week4-Insights-Report
-# Week 4: Write the Insights Report
 
 ## Project Overview
 This project presents an insights report based on the Netflix Movies and TV Shows dataset. It summarises the findings from Week 1 (Data Cleaning), Week 2 (Data Analysis with Excel Formulas), and Week 3 (Data Visualization).
